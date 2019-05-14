@@ -1,7 +1,8 @@
-
-Pipelines works on a modified [todo.txt](https://github.com/todotxt/todo.txt) format. We've made some additions and changes to provide more structure to the sales process and align better with modern contexts of certain symbols.
+Things are the foundation of the Pipelines workflow. 
 
 ## The Format
+The structure of things in Pipelines is based off a modified [todo.txt](https://github.com/todotxt/todo.txt) format. We've made some additions and changes to provide more structure to the sales process and align better with modern contexts of certain symbols.
+
 Here's what a single thing looks like:
 > x (B) 2019-05-14 2019-04-05 | send ~quote @mark-rowland regarding new #fish board ^MROW-d015 '''wants orange board, 6'6" long, no thrusters'''
 
