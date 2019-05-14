@@ -9,6 +9,24 @@
 1. Follow above steps to create a new project tag (creating project first prevents duplicate project names)
 2. Add a new task in todo.txt file referencing the project with a ^ tag
 
+### Where each stage resides
+Stage | Location
+----- | --------
+**Projects** |
+Project List | OneNote
+Project Notes | OneNote / Apple Notes / paper
+Project Status | todo.txt
+Pipeline View | *Not implemented*
+**Tasks** |
+Task List | todo.txt / paper
+Task Export | *Not implemented*
+**Leads** |
+Lead tracking | Excel
+**People** | 
+Contact List | Excel
+
+
+
 ## Ideal Workflow
 1. Create a new task or entry. When using other associated tags (like company name, code, person name, etc. sidebar will show the current open projects and also show the next project name for that particular code)
 
