@@ -2,8 +2,26 @@
 Pipelines works on a modified [todo.txt](https://github.com/todotxt/todo.txt) format. We've made some additions and changes to provide more structure to the sales process and align better with modern contexts of certain symbols.
 
 ## The Format
-Here's what a single line looks like:
-> x (B) 2019-05-14 2019-05-05 | send ~email to 
+Here's what a single thing looks like:
+> x (B) 2019-05-14 2019-04-05 | send ~quote @mark-rowland regarding new #fish board ^MROW-d015 '''wants orange board, 6'6" long, no thrusters'''
+
+#### x | thing status
+Is this something that needs to be completed, is waiting on something else before it can be completed, or is completed? Indicate its status by using o - open, w - waiting, or x - complete.
+
+#### (B) | priority
+Optionally assign a priority to your thing using a capital letter in parentheses. A is the highest priority and Z is the lowest.
+
+#### 2019-05-14 | completion date
+Date the thing was marked as completed.
+
+#### 2019-04-05 | creation date
+Date the thing was entered into pipelines.
+
+#### send ~quote @mark-rowland regarding new #fish board ^MROW-d015 | thing title
+A brief description of what it is you have done or want to do. Use as many of the tags outlined in the "Tags" section below to make it easier to find your thing later.
+
+#### '''wants orange board, 6'6" long, no thrusters''' | notes
+Describe your thing or add further details using the notes block by surrounding it in triple apostrophes.
 
 ## Tags
 ### In todo.txt
@@ -36,6 +54,11 @@ quote / qt | quote number
 order / or | order number
 po | purchase order number
 due | due date (year-month-day format)
+
+## Future (and current) considerations
+- Should notes be indicated with block quotes (\>) instead of inline code (''') notation?
+- How should the prioritization system be implemented?
+- Should support for subtasking be added?
 
 
 
