@@ -1,7 +1,7 @@
 The following tables include the proposed schema for the actions table/relation. In the relation, these would all be in a single row, but they have been split up for clarity.
 
 
-**Information module**
+#Information module
 
 -- | status | type | contact ID | account ID | title | notes
 -------|--------|------|------------|------------|-------|------
