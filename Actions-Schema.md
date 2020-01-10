@@ -13,17 +13,17 @@ The following tables include the proposed schema for the actions table/relation.
 
 *an action must be tied to a contact or a company
 
-# Categorizing Module
+# Categorizing module
 
 -- | priority | situation | project ID | area | initiative | tag
 ---|----------|-----------|------------|------|------------|----
-**example** | 3 | waiting | 20190515SWAG0007 | sell | board-blitz | #longboard #pink
+**example** | 3 | waiting | p20190515SWAG007 | sell | board-blitz | #longboard #pink
 **mandatory** | | | | | |
-**text entry** | (3) | {waiting} | +20190515swag0007 | ^sell | *board-blitz | #longboard
+**text entry** | (3) | {waiting} | +p20190515swag007 | ^sell | *board-blitz | #longboard
 **options** | 0-99 | waiting; pending; someday; in progress | any project ID | any area (configurable) | any initiative | any characters, set length, no spaces
 **description** | How important is this? | Mechanism for handing tasks that can't be completed right now | Relating tasks to a project | Categorizing tasks into their focus areas | Categorizing tasks into initiatives | Whatever it is people use hashtags for #yolo
 
-# CRM integration Module
+# CRM integration module
 Tagging system to link information in pipelines with information from a CRM. In the future, this will also allow interfacing with downloaded order and quote data.
 
 -- | lead number | opportunity number | quote number | order number
@@ -33,5 +33,13 @@ Tagging system to link information in pipelines with information from a CRM. In 
 **text entry** | lead:1015614 | opp:3001231562 | quote:3115000 | order:309215322
 **options** | numbers | numbers | numbers | numbers
 
+# Admin module
+All of the back end information
 
+-- | action ID | closed date | open date | start date | due date
+---|-----------|-------------|-----------|------------|---------
+**example** | a20191005PENX007 | | 2019-10-05 14:16 | 2019-10-11 | 2019-11-16
+**mandatory** | yes* | yes | yes | | 
+**text entry** | a + open date + company code or first 4 of last (with x if needed for spaces) + sequential three digit number | start date |date/time immediately to right of o/x if two date/times| date/time immediately to right of closed date, or only one | start:2019-10-11 | due:2019-11-16
 
+*required if status is closed
