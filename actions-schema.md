@@ -21,7 +21,7 @@ The following tables include the proposed schema for the actions table/relation.
 **mandatory** | | | | | | |
 **text entry** | (3) | {waiting} | | +p20190515swag007 | ^sell | *board-blitz | #longboard
 **options** | 0-99 | waiting; pending; someday; in progress | True or False |any project ID | any area (configurable) | any initiative | any characters, set length, no spaces
-**description** | How important is this? | Mechanism for handing tasks that can't be completed right now | Is this the next action to move this project forward? | Relating tasks to a project | Categorizing actions into their focus areas | Categorizing actions into initiatives | Whatever it is people use hashtags for #yolo
+**description** | How important is this? | Mechanism for handing actions that can't be completed right now | Is this the next action to move a project forward? | Relating actions to a project | Categorizing actions into their focus areas | Categorizing actions into initiatives | Whatever it is people use hashtags for #yolo
 
 # CRM integration module
 Tagging system to link information in pipelines with information from a CRM. In the future, this will also allow interfacing with downloaded order and quote data.
