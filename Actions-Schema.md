@@ -5,7 +5,7 @@ The following tables include the proposed schema for the actions table/relation.
 
 -- | status | type | contact ID | account ID | title | notes
 ---|--------|------|------------|------------|-------|------
-**example** | open | quote | C12345678 | CRS | Longboard for Mike | Mike is looking for a new, pink longboard with a 15% discount
+**example** | open | quote | C12345678 | PENX | Longboard for Mike | Mike is looking for a new, pink longboard with a 15% discount
 **mandatory** | yes | yes | yes* | yes* | yes | |
 **text entry** | o/x | ~ | @ | & | | ''' notes '''
 **options** | open; closed | configurable | Any contact ID | Any account ID | Any characters, presumably some limit | Any characters, presumably some limit
