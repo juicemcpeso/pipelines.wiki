@@ -39,7 +39,9 @@ All of the back end information
 -- | action ID | closed date | open date | start date | due date
 ---|-----------|-------------|-----------|------------|---------
 **example** | a20191005PENX007 | | 2019-10-05 14:16 | 2019-10-11 | 2019-11-16
-**mandatory** | yes* | yes | yes | | 
-**text entry** | a + open date + company code or first 4 of last (with x if needed for spaces) + sequential three digit number | start date |date/time immediately to right of o/x if two date/times| date/time immediately to right of closed date, or only one | start:2019-10-11 | due:2019-11-16
+**mandatory** | yes | yes* | yes | | 
+**text entry** | a + open date + company code + sequential three digit number starting at 000 | date/time immediately to right of o/x if two date/times| date/time immediately to right of closed date, or only one | start:2019-10-11 | due:2019-11-16
+**options** | specified ID format | 24 hour date/time | 24 hour date/time | yyyy-mm-dd date | yyyy-mm-dd date
+**description** | unique identifier for each action | when was action closed? | when was the action opened | when do you want to start working on the action? | when is the action due?
 
 *required if status is closed
