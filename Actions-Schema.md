@@ -16,7 +16,7 @@ The following tables include the proposed schema for the actions table/relation.
 # Categorizing module
 
 -- | priority | situation | next action | project ID | area | initiative | tag
----|----------|-----------|------------|------|------------|----
+---|----------|-----------|-------------|------------|------|------------|----
 **example** | 3 | waiting | True | p20190515SWAG007 | sell | board-blitz | #longboard #pink
 **mandatory** | | | | | | |
 **text entry** | (3) | {waiting} | | +p20190515swag007 | ^sell | *board-blitz | #longboard
